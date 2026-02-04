@@ -1,0 +1,241 @@
+
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    /**
+     * @description Checks if the request is made by an authenticated user.
+     * @path N/A
+     * @allow N/A
+     * @deny N/A
+     * @principle Verified Identity
+     */
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    /**
+     * @description Checks if the authenticated user's UID matches the provided userId.
+     * @path N/A
+     * @allow N/A
+     * @deny N/A
+     * @principle Ownership
+     */
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+      /**
+       * @description Checks if the authenticated user's UID matches the provided userId and the document exists.
+       * @path N/A
+       * @allow N/A
+       * @deny N/A
+       * @principle Ownership and Existence
+       */
+      function isExistingOwner(userId) {
+        return isOwner(userId) && resource != null;
+      }
+
+    /**
+     * @description Checks if the authenticated user has admin privileges by checking for their UID in the `roles_admin` collection.
+     * @path N/A
+     * @allow N/A
+     * @deny NA
+     * @principle Roles
+     */
+    function isAdmin() {
+      return isSignedIn() && exists(/databases/$(database)/documents/roles_admin/$(request.auth.uid));
+    }
+
+    /**
+     * @description Rules for author profiles.
+     * @path /users/{authorId}
+     * @allow (create) User with UID 'user_abc' can create their profile at /users/user_abc.
+     * @deny (create) User with UID 'user_abc' cannot create a profile at /users/user_xyz.
+     * @principle Enforces user-ownership for profile creation.
+     */
+    match /users/{authorId} {
+      allow get: if true;
+      allow list: if true;
+      allow create: if isOwner(authorId);
+      allow update: if isExistingOwner(authorId);
+      allow delete: if isExistingOwner(authorId) || isAdmin();
+    }
+
+    /**
+     * @description Rules for blog posts under a specific author.
+     * @path /users/{authorId}/blogPosts/{blogPostId}
+     * @allow (create) User with UID 'user_abc' can create a blog post under /users/user_abc/blogPosts/post_123.
+     * @deny (create) User with UID 'user_abc' cannot create a blog post under /users/user_xyz/blogPosts/post_123.
+     * @principle Enforces path-based document ownership for blog post creation and modification.
+     */
+    match /users/{authorId}/blogPosts/{blogPostId} {
+      allow get: if true;
+      allow list: if isOwner(authorId);
+      allow create: if isOwner(authorId);
+      allow update: if isExistingOwner(authorId);
+      allow delete: if isExistingOwner(authorId) || isAdmin();
+    }
+
+    /**
+     * @description Rules for tags.
+     * @path /tags/{tagId}
+     * @allow (get, list) Anyone can read tags.
+     * @deny (create, update, delete) Only authenticated users can create, update, or delete tags.
+     * @principle Allows public read access but restricts writes to authenticated users.
+     */
+    match /tags/{tagId} {
+      allow get: if true;
+      allow list: if true;
+      allow create: if isSignedIn();
+      allow update: if isSignedIn() || isAdmin();
+      allow delete: if isSignedIn() || isAdmin();
+    }
+
+    /**
+     * @description Rules for carousel items.
+     * @path /carouselItems/{carouselItemId}
+     * @allow (get, list) Anyone can read carousel items.
+     * @deny (create, update, delete) Only authenticated users can create, update, or delete carousel items.
+     * @principle Allows public read access but restricts writes to authenticated users.
+     */
+    match /carouselItems/{carouselItemId} {
+      allow get: if true;
+      allow list: if true;
+      allow create: if isSignedIn() || isAdmin();
+      allow update: if isSignedIn() || isAdmin();
+      allow delete: if isSignedIn() || isAdmin();
+    }
+
+    /**
+     * @description Rules for news articles.
+     * @path /newsArticles/{newsArticleId}
+     * @allow (read) Anyone can read news articles.
+     * @deny (create, update, delete) Only authenticated users can create, update, or delete news articles.
+     * @principle Allows public read access but restricts writes to authenticated users.
+     */
+    match /newsArticles/{newsArticleId} {
+      allow read: if true;
+      allow create: if isSignedIn() || isAdmin();
+      allow update: if isSignedIn() || isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    /**
+     * @description Rules for programs.
+     * @path /programs/{programId}
+     * @allow (get, list) Anyone can read programs.
+     * @deny (create, update, delete) Only authenticated users can create, update, or delete programs.
+     * @principle Allows public read access but restricts writes to authenticated users.
+     */
+    match /programs/{programId} {
+      allow get: if true;
+      allow list: if true;
+      allow create: if isSignedIn() || isAdmin();
+      allow update: if isSignedIn() || isAdmin();
+      allow delete: if isSignedIn() || isAdmin();
+    }
+
+    /**
+     * @description Rules for accreditations.
+     * @path /accreditations/{accreditationId}
+     * @allow (get, list) Anyone can read accreditations.
+     * @deny (create, update, delete) Only authenticated users can create, update, or delete accreditations.
+     * @principle Allows public read access but restricts writes to authenticated users.
+     */
+    match /accreditations/{accreditationId} {
+      allow get: if true;
+      allow list: if true;
+      allow create: if isSignedIn() || isAdmin();
+      allow update: if isSignedIn() || isAdmin();
+      allow delete: if isSignedIn() || isAdmin();
+    }
+
+    /**
+      * @description Rules for newsletter subscriptions.
+      * @path /subscriptions/{subscriptionId}
+      * @allow (create) Anyone can create a new subscription.
+      * @deny (get, list, update, delete) Public users cannot read, update, or delete subscriptions.
+      * @principle Allows public write for subscriptions but protects subscriber data.
+      */
+    match /subscriptions/{subscriptionId} {
+      allow read, list, write: if isAdmin();
+      allow create: if true;
+    }
+    
+    /**
+     * @description Rules for contact form submissions.
+     * @path /contactUs/{submissionId}
+     * @allow (create) Anyone can create a new contact submission.
+     * @deny (get, list, update, delete) Public users cannot read, update, or delete submissions.
+     * @principle Allows public write for contact submissions but protects submitted data.
+     */
+    match /contactUs/{submissionId} {
+      allow read, write: if isAdmin();
+      allow create: if true;
+    }
+
+    /**
+     * @description Rules for tour booking submissions.
+     * @path /tourBookings/{bookingId}
+     * @allow (create) Anyone can create a new tour booking.
+     * @deny (get, list, update, delete) Public users cannot read, update, or delete bookings.
+     * @principle Allows public write for tour bookings but protects submitted data.
+     */
+    match /tourBookings/{bookingId} {
+        allow get, list, write: if isAdmin();
+        allow create: if true;
+    }
+
+    /**
+      * @description Rules for admin role assignment.
+      * @path /roles_admin/{uid}
+      * @allow (create) User with UID 'admin_user' can be added to roles_admin.
+      * @deny (create, update, delete) Only authenticated users can create roles.
+      * @principle Allows public read access but restricts writes to authenticated users.
+      */
+     match /roles_admin/{uid} {
+        allow get: if isAdmin();
+        allow list: if false;
+        allow create: if isSignedIn() && isAdmin();
+        allow update: if false;
+        allow delete: if isAdmin();
+     }
+
+    /**
+     * @description Rules for testimonials.
+     * @path /testimonials/{testimonialId}
+     * @allow (get, list) Anyone can read testimonials.
+     * @deny (create, update, delete) Only authenticated admins can manage testimonials.
+     * @principle Allows public read access for testimonials but restricts writes to admins.
+     */
+    match /testimonials/{testimonialId} {
+      allow get: if true;
+      allow list: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    /**
+     * @description Rules for issue reports.
+     * @path /reportedIssues/{issueId}
+     * @allow (create) Anyone can report an issue.
+     * @deny (read, update, delete) Only admins can manage reported issues.
+     * @principle Allows public write for issue reporting but protects data.
+     */
+    match /reportedIssues/{issueId} {
+      allow create: if true;
+      allow read, list, write: if isAdmin();
+    }
+  }
+}
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if true;
+    }
+  }
+}
+
+    

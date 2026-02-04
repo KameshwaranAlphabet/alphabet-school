@@ -1,0 +1,1010 @@
+{
+  "founderHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/From%20Our%20Founder%2FFrom%20Our%20founder%20Hero%20Image.jpg?alt=media&token=4cd99c30-fbcd-4a0f-866e-c5502db2f125",
+    "hint": "inspirational abstract"
+  },
+  "founderQuoteBg": {
+    "src": "https://picsum.photos/seed/quote-bg/1200/400",
+    "hint": "subtle pattern"
+  },
+  "guidingStatementsHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FAbout%20Alphabet%2FGuiding%20Statements%20Header.jpg?alt=media&token=36769d2e-92c6-4f78-99a6-d5258fccffa9",
+    "hint": "compass abstract"
+  },
+  "campusesHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FEnrollment%2FVisit%20Us.jpg?alt=media&token=76d97667-2b09-4915-98b7-629c444c7a7c",
+    "hint": "school campus aerial"
+  },
+  "kindergartenHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FPathways%2FKindergarten%20Header.jpg?alt=media&token=ed04a16e-0394-4984-a727-87cbec6cb295",
+    "hint": "children playing joyfully"
+  },
+  "kinderIntro": {
+    "src": "https://picsum.photos/seed/kinder-intro/800/1000",
+    "hint": "teacher helping student"
+  },
+  "kinderIntro2": {
+    "src": "https://picsum.photos/seed/kinder-intro-2/400/300",
+    "hint": "children learning together"
+  },
+  "kinderIntro3": {
+    "src": "https://picsum.photos/seed/kinder-intro-3/400/300",
+    "hint": "child smiling classroom"
+  },
+  "kinderGallery1": {
+    "src": "https://picsum.photos/seed/kinder-gallery-1/800/600",
+    "hint": "children playing"
+  },
+  "kinderGallery2": {
+    "src": "https://picsum.photos/seed/kinder-gallery-2/800/600",
+    "hint": "child painting"
+  },
+  "kinderGallery3": {
+    "src": "https://picsum.photos/seed/kinder-gallery-3/800/600",
+    "hint": "teacher child reading"
+  },
+  "kinderGallery4": {
+    "src": "https://picsum.photos/seed/kinder-gallery-4/800/600",
+    "hint": "children in circle"
+  },
+  "kinderPlayBased": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/KinderGardern%2FFoundations%20in%20Kindergarten%2FKG_Play-BasedInquir.jpeg?alt=media&token=77812217-6fe6-455d-a5fa-9eac8f74695b",
+    "hint": "child exploring texture"
+  },
+  "kinderCreative": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/KinderGardern%2FFoundations%20in%20Kindergarten%2FKG_CreativeExpressio.jpeg?alt=media&token=73ae6213-01d0-45b5-adad-a6e606498430",
+    "hint": "child with paintbrush"
+  },
+  "kinderParent": {
+    "src": "https://picsum.photos/seed/kinder-parent/400/300",
+    "hint": "parent child learning"
+  },
+  "eypHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website-Static-Images%2FEarly%20Years%20Programme.jpg?alt=media&token=57c74216-bc13-4936-88d6-e1b635559b3b",
+    "hint": "children exploring nature"
+  },
+  "eypLang": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/EYP%20images%2FConfidence%20%26%20Independence%2FKG_LanguageLogi%20(1).jpeg?alt=media&token=ed67cb9e-8be6-4515-b208-a8424188dc25",
+    "hint": "child telling story"
+  },
+  "eypCreative": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/EYP%20images%2FConfidence%20%26%20Independence%2FKG%20_%20creative%20and%20critcial.png?alt=media&token=7ad1e522-f9ba-409b-a036-1cf1eed4deaa",
+    "hint": "kids playing imaginatively"
+  },
+  "eypSocial": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/EYP%20images%2FConfidence%20%26%20Independence%2FKG_socialandemotional.jpeg?alt=media&token=1e68d2d3-bf29-481b-9071-4fc394f1b1c6",
+    "hint": "children sharing toys"
+  },
+  "eypConfidence": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/EYP%20images%2FConfidence%20%26%20Independence%2FKG_ConfidenceIndependenc.jpeg?alt=media&token=7c280c22-c5dc-4ee7-92ff-4ec5647a3d0f",
+    "hint": "child standing proudly"
+  },
+  "eypPlay1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Early%20Years%20Programme%20Images%2FExplorers%20annimal%20pet%20-%20show%20%26%20tell%20(1).jpg?alt=media&token=5b26b3c9-73e2-45e3-a602-d9616e1591f8",
+    "hint": "outdoor learning"
+  },
+  "eypPlay2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Early%20Years%20Programme%20Images%2FExplorers%20annimal%20pet%20-%20show%20%26%20tell%20(5).jpg?alt=media&token=e937d5c9-5582-4573-98fe-fdd38f382a32",
+    "hint": "building with blocks"
+  },
+  "eypPlay3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Early%20Years%20Programme%20Images%2FExplorers%20annimal%20pet%20-%20show%20%26%20tell%20(8).jpg?alt=media&token=8ff0fa70-ca7f-4402-b229-1ab9b986e309",
+    "hint": "children painting"
+  },
+  "eypGallery1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/EYP%20images%2FExplorers%20Sharing%20toys%20-UOI%20(3).jpg?alt=media&token=0153062c-7488-48a8-bd76-c00091cd7ab0",
+    "hint": "children sharing toys"
+  },
+  "eypGallery2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/EYP%20images%2FSocial%20%26%20Emotional%20Growth%2FSMC%20x%20PVK%20-%20Explorers%20Games%20(22).jpg?alt=media&token=669df29c-1bdf-4bbf-a41d-db57683a0065",
+    "hint": "children playing together"
+  },
+  "eypGallery3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/EYP%20images%2FSocial%20%26%20Emotional%20Growth%2FSMC%20x%20PVK-%20Exploerers%20games%20(56).jpg?alt=media&token=6c541457-ff1b-40c1-b485-d61f4939ca40",
+    "hint": "outdoor group game"
+  },
+  "eypGallery4": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/EYP%20images%2FSocial%20%26%20Emotional%20Growth%2FSMC%20x%20PVK%20-%20Explorers%20Games%20(4).jpg?alt=media&token=d566c578-da07-420c-9c2e-0f51da50e104",
+    "hint": "kids teamwork game"
+  },
+  "eypGallery5": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/EYP%20images%2FSocial%20%26%20Emotional%20Growth%2FExplorers%20planting%20(21).jpg?alt=media&token=e2d54c1d-f423-4a31-86eb-52bd6d7fc22d",
+    "hint": "child planting seedling"
+  },
+  "eypGallery6": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/EYP%20images%2FSocial%20%26%20Emotional%20Growth%2FExplorers%20planting%20(2).jpg?alt=media&token=1440736e-0175-45ab-9330-1d6d8f7417a7",
+    "hint": "children gardening"
+  },
+  "eypGallery7": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/EYP%20images%2FSocial%20%26%20Emotional%20Growth%2FSMC%20x%20PVK%20-%20Explorers%20Games%20(22).jpg?alt=media&token=669df29c-1bdf-4bbf-a41d-db57683a0065",
+    "hint": "children playing together"
+  },
+  "pypHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FPathways%2FPrimary%20Years%20Programme%20Header.jpg?alt=media&token=eb611344-9610-41a9-93d2-bce982f568e1",
+    "hint": "primary students"
+  },
+  "pypThemeWho": {
+    "src": "https://picsum.photos/seed/who-we-are/800/600",
+    "hint": "identity"
+  },
+  "pypThemeWhere": {
+    "src": "https://picsum.photos/seed/where-we-are/800/600",
+    "hint": "orientation"
+  },
+  "pypThemeHowExpress": {
+    "src": "https://picsum.photos/seed/how-we-express/800/600",
+    "hint": "expression"
+  },
+  "pypThemeHowWorks": {
+    "src": "https://picsum.photos/seed/how-world-works/800/600",
+    "hint": "science"
+  },
+  "pypThemeHowOrganize": {
+    "src": "https://picsum.photos/seed/how-we-organize/800/600",
+    "hint": "organization"
+  },
+  "pypThemeSharing": {
+    "src": "https://picsum.photos/seed/sharing-planet/800/600",
+    "hint": "sustainability"
+  },
+  "pypTrans": {
+    "src": "https://picsum.photos/seed/transdisciplinary/800/600",
+    "hint": "connected learning"
+  },
+  "pypxExhibit": {
+    "src": "https://picsum.photos/seed/pypx-exhibit/800/600",
+    "hint": "student exhibition"
+  },
+  "pypxHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FPYP%20Exhibition%20(PYPx).jpg?alt=media&token=54b6c9e7-5b92-47d4-be08-f3ed4dac5086",
+    "hint": "exhibition"
+  },
+  "pypxGallery1": {
+    "src": "https://picsum.photos/seed/pypx-1/800/600",
+    "hint": "exhibition project"
+  },
+  "pypxGallery2": {
+    "src": "https://picsum.photos/seed/pypx-2/800/600",
+    "hint": "exhibition project"
+  },
+  "pypxGallery3": {
+    "src": "https://picsum.photos/seed/pypx-3/800/600",
+    "hint": "exhibition project"
+  },
+  "pypxGallery4": {
+    "src": "https://picsum.photos/seed/pypx-4/800/600",
+    "hint": "exhibition project"
+  },
+  "pypxExhibitGallery1": {
+    "src": "https://picsum.photos/seed/pxeg-1/800/600",
+    "hint": "student work"
+  },
+  "pypxExhibitGallery2": {
+    "src": "https://picsum.photos/seed/pxeg-2/800/600",
+    "hint": "student work"
+  },
+  "pypxExhibitGallery3": {
+    "src": "https://picsum.photos/seed/pxeg-3/800/600",
+    "hint": "student work"
+  },
+  "pypxExhibitGallery4": {
+    "src": "https://picsum.photos/seed/pxeg-4/800/600",
+    "hint": "student work"
+  },
+  "pypxExhibitGallery5": {
+    "src": "https://picsum.photos/seed/pxeg-5/800/600",
+    "hint": "student work"
+  },
+  "pypxExhibitGallery6": {
+    "src": "https://picsum.photos/seed/pxeg-6/800/600",
+    "hint": "student work"
+  },
+  "pypxExhibitGallery7": {
+    "src": "https://picsum.photos/seed/pxeg-7/800/600",
+    "hint": "student work"
+  },
+  "pypxExhibitGallery8": {
+    "src": "https://picsum.photos/seed/pxeg-8/800/600",
+    "hint": "student work"
+  },
+  "personalProjectHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FPersonal%20Project%20(2).jpg?alt=media&token=6ba2d19d-e6f3-49d8-8991-56e10b8748d7",
+    "hint": "research"
+  },
+  "personalProjectShowcase": {
+    "src": "https://picsum.photos/seed/pp-showcase/800/600",
+    "hint": "project presentation"
+  },
+  "personalProjectGallery1": {
+    "src": "https://picsum.photos/seed/pp-1/800/600",
+    "hint": "student project"
+  },
+  "personalProjectGallery2": {
+    "src": "https://picsum.photos/seed/pp-2/800/600",
+    "hint": "student project"
+  },
+  "personalProjectGallery3": {
+    "src": "https://picsum.photos/seed/pp-3/800/600",
+    "hint": "student project"
+  },
+  "personalProjectGallery4": {
+    "src": "https://picsum.photos/seed/pp-4/800/600",
+    "hint": "student project"
+  },
+  "mypHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FPathways%2FMiddle%20Years%20Programme%20Header.jpg?alt=media&token=e704343d-ef7e-4cfe-8cde-cc74d50d2e2f",
+    "hint": "secondary students"
+  },
+  "mypSubjects": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FMYP%2FInquiry%20Across%20Eight%20Subjects.png?alt=media&token=8e57779c-b0b5-4d1c-8347-e89d4afa5c9a",
+    "hint": "secondary subjects"
+  },
+  "serviceAsAction": {
+    "src": "https://picsum.photos/seed/saa/800/600",
+    "hint": "community service"
+  },
+  "communityProject": {
+    "src": "https://picsum.photos/seed/cp/800/600",
+    "hint": "social impact"
+  },
+  "dpHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FPathways%2FDiploma%20Programme%20Header.jpg?alt=media&token=694a6759-2153-4899-bf75-3c77f810094a",
+    "hint": "graduating students"
+  },
+  "dpTok": {
+    "src": "https://picsum.photos/seed/dp-tok/800/600",
+    "hint": "philosophy"
+  },
+  "dpEe": {
+    "src": "https://picsum.photos/seed/dp-ee/800/600",
+    "hint": "academic paper"
+  },
+  "dpCas": {
+    "src": "https://picsum.photos/seed/dp-cas/800/600",
+    "hint": "creativity action"
+  },
+  "learningSupportHero": {
+    "src": "https://picsum.photos/seed/ls-hero/1920/1080",
+    "hint": "inclusive education"
+  },
+  "guidancePillar1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Academic%20Guidance%2FCommunity%20of%20Support-min.JPG?alt=media&token=c830f723-1214-4620-b215-48bd65902dea",
+    "hint": "compass pointing north"
+  },
+  "guidancePillar2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Academic%20Guidance%2FGrowth%20%26%20Progress-min.JPG?alt=media&token=5f8358a9-3fe1-4372-84a2-f1b497a5b524",
+    "hint": "student climbing staircase"
+  },
+  "guidancePillar3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Academic%20Guidance%2FPurpose%20%26%20Goal%20Setting-min.JPG?alt=media&token=4b0e4765-7c33-4584-9dd5-a8d93bac6e3a",
+    "hint": "collaborative team hands"
+  },
+  "academicGuidanceHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FPathways%2FAcademic%20Guidance%20Header.jpg?alt=media&token=a5e221ea-1dcf-420d-a08f-bd2131522b8c",
+    "hint": "guidance"
+  },
+  "inclusiveSupportHero": {
+    "src": "https://picsum.photos/seed/is-hero/1920/1080",
+    "hint": "diverse learners"
+  },
+  "inclusiveSupportPillar1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FInclusive%20Support%2FCollaborative%20Partnership.jpg?alt=media&token=1e50a679-f00c-4608-9f2d-043d2fec709e",
+    "hint": "team effort"
+  },
+  "inclusiveSupportPillar2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FInclusive%20Support%2FEmpathy.jpg?alt=media&token=ea4832c7-faa4-498a-a93f-4eaa591ea32d",
+    "hint": "kind teacher"
+  },
+  "inclusiveSupportPillar3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FInclusive%20Support%2FEmpowerment%20%26%20Independence.jpg?alt=media&token=057b844c-6bba-4f1d-8761-e4323d1e88d9",
+    "hint": "confident student"
+  },
+  "mediaArtHero": {
+    "src": "https://picsum.photos/seed/ma-hero/1920/1080",
+    "hint": "digital storytelling"
+  },
+  "mypDpImage": {
+    "src": "https://picsum.photos/seed/mypdp/800/600",
+    "hint": "senior students"
+  },
+  "pypEslHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FPathways%2FESL%20in%20the%20PYP%20Header.jpg?alt=media&token=a6e73a0e-4345-4fab-886d-4097d4eec831",
+    "hint": "esl support"
+  },
+  "pypEslInclusion": {
+    "src": "https://picsum.photos/seed/pesl-inc/800/600",
+    "hint": "inclusive class"
+  },
+  "selHero": {
+    "src": "https://picsum.photos/seed/sel-hero/1920/1080",
+    "hint": "empathy learning"
+  },
+  "kindnessJournal": {
+    "src": "https://picsum.photos/seed/kj/800/600",
+    "hint": "diary writing"
+  },
+  "kindnessClass": {
+    "src": "https://picsum.photos/seed/kc/800/600",
+    "hint": "group discussion"
+  },
+  "admissionProcessHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FEnrollment%2FAdmission%20Process%20Header.jpg?alt=media&token=51a6bbe0-fb7d-480b-a0c0-62b0115be838",
+    "hint": "enrollment"
+  },
+  "faqHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FEnrollment%2FFAQs%20Banner%20Header.jpg?alt=media&token=9a79603b-4699-44da-8588-d26f307b7a79",
+    "hint": "questions"
+  },
+  "contactUsHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website-Static-Images%2FContact%20Us.jpg?alt=media&token=fae92301-0c44-4f0f-8028-2726180cf34a",
+    "hint": "customer service"
+  },
+  "gradeComparisonHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FEnrollment%2FGrade%20Comparison%20Header.jpg?alt=media&token=abb7fd4d-1b1a-450e-bd32-1c9bdd1c522b",
+    "hint": "academic comparison"
+  },
+  "prospectusHero": {
+    "src": "https://picsum.photos/seed/pros-hero/1920/1080",
+    "hint": "school brochure"
+  },
+  "virtualTourHero": {
+    "src": "https://picsum.photos/seed/vth-hero/1920/1080",
+    "hint": "online tour"
+  },
+  "familiesRelocatingHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FEnrollment%2FFamilies%20Relocating%20Header.jpg?alt=media&token=bf9ba18f-6e7b-425f-9c8c-7a000de6f56e",
+    "hint": "global family"
+  },
+  "chennaiGuide": {
+    "src": "https://picsum.photos/seed/cg/800/600",
+    "hint": "chennai cityscape"
+  },
+  "lifeSkillsHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FSocial-Emotional%20Learning%2FLife%20Skills%20Header%201.jpg?alt=media&token=64e608a2-2ed5-4732-8e49-e14f1e2bb25f",
+    "hint": "life skills"
+  },
+  "wellbeingHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FSocial-Emotional%20Learning%2FWellbeing%20%26%20Mental%20Health%20Header%20(2).jpg?alt=media&token=8b04f295-7826-49e3-b1fb-16e0f2912ebb",
+    "hint": "mental health"
+  },
+  "wellbeingCommittee": {
+    "src": "https://picsum.photos/seed/wbc/800/600",
+    "hint": "support team"
+  },
+  "valuesEthicsHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FSocial-Emotional%20Learning%2FValues%20%26%20Ethics%20Header%20(2).jpg?alt=media&token=0c9a24f9-1df8-45ed-b9de-470b50758d6c",
+    "hint": "integrity values"
+  },
+  "valuesHero": {
+    "src": "https://picsum.photos/seed/vh-hero/1920/1080",
+    "hint": "character development"
+  },
+  "valuesEducation": {
+    "src": "https://picsum.photos/seed/ve/800/600",
+    "hint": "principled learning"
+  },
+  "innovationHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FInnovation%20and%20technology.jpg?alt=media&token=775e8d31-b424-44b8-9890-bd44e50e2f80",
+    "hint": "coding"
+  },
+  "visualArtHero": {
+    "src": "https://picsum.photos/seed/vah-hero/1920/1080",
+    "hint": "creative studio"
+  },
+  "vtCover": {
+    "src": "https://picsum.photos/seed/vtc/1920/1080",
+    "hint": "tour cover"
+  },
+  "vtClassroom": {
+    "src": "https://picsum.photos/seed/vtcl/800/600",
+    "hint": "modern class"
+  },
+  "vtLibrary": {
+    "src": "https://picsum.photos/seed/vtl/800/600",
+    "hint": "library shelves"
+  },
+  "vtSports": {
+    "src": "https://picsum.photos/seed/vts/800/600",
+    "hint": "sports field"
+  },
+  "vtAuditorium": {
+    "src": "https://picsum.photos/seed/vta/800/600",
+    "hint": "theatre stage"
+  },
+  "visualArtGallery1": {
+    "src": "https://picsum.photos/seed/vag-1/800/600",
+    "hint": "art display"
+  },
+  "visualArtGallery2": {
+    "src": "https://picsum.photos/seed/vag-2/800/600",
+    "hint": "art display"
+  },
+  "visualArtGallery3": {
+    "src": "https://picsum.photos/seed/vag-3/800/600",
+    "hint": "art display"
+  },
+  "visualArtGallery4": {
+    "src": "https://picsum.photos/seed/vag-4/800/600",
+    "hint": "art display"
+  },
+  "artExpoHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FStudent%20Arts%20Expo.jpg?alt=media&token=faf92895-4831-4082-863f-76da113c1538",
+    "hint": "student exhibition"
+  },
+  "wscHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FWorld%20Scholars%20Cup%20(1).jpg?alt=media&token=db040a22-61e2-46ee-ab96-e78262493533",
+    "hint": "academic cup"
+  },
+  "wscAction": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FWorld%20Scholars%20Cup%2FWorld%20Stage.webp?alt=media&token=76be1102-9e97-484c-b4b2-a5e5453b0b33",
+    "hint": "scholars debate"
+  },
+  "munHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FWorld%20Scholars%20Cup%20(1).jpg?alt=media&token=db040a22-61e2-46ee-ab96-e78262493533",
+    "hint": "un conference"
+  },
+  "munAction": {
+    "src": "https://picsum.photos/seed/muna/800/600",
+    "hint": "student diplomat"
+  },
+  "sportsDayHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FInter-house%20Competitions%20(1).jpg?alt=media&token=5e054dcf-8b91-4a07-aaf9-7ebbbad75e68",
+    "hint": "sports event"
+  },
+  "summerCampHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FSummer%20Camps.jpg?alt=media&token=33789d68-cf3d-4bf4-8720-94d0988a616e",
+    "hint": "summer fun"
+  },
+  "investitureHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FInvestiture%20Ceremony.jpg?alt=media&token=38bc8537-69c5-4aae-ada3-32560635ebef",
+    "hint": "leaders"
+  },
+  "interhouseHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FInter-house%20Competitions%20(1).jpg?alt=media&token=5e054dcf-8b91-4a07-aaf9-7ebbbad75e68",
+    "hint": "house competition"
+  },
+  "tokHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FTheory%20of%20Knowledge%20(TOK).jpg?alt=media&token=f20be479-4d41-40ad-8827-d74559369378",
+    "hint": "philosophy"
+  },
+  "designExpoHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website-Static-Images%2FDesign%20Expo%20-1.jpg?alt=media&token=a3b3dcac-b47f-4b52-ab26-8fa3d9145c61",
+    "hint": "maker space"
+  },
+  "danceHero": {
+    "src": "https://picsum.photos/seed/dh-hero/1920/1080",
+    "hint": "stage dance"
+  },
+  "celebrationsHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FCelebrations%20of%20Learning%20(1).jpg?alt=media&token=88a5a8a4-d5f2-4816-aee8-16ec3676a972",
+    "hint": "celebration"
+  },
+  "carnivalHero": {
+    "src": "https://picsum.photos/seed/car-hero/1920/1080",
+    "hint": "festival stalls"
+  },
+  "carnivalGallery1": {
+    "src": "https://picsum.photos/seed/cg-1/800/600",
+    "hint": "carnival fun"
+  },
+  "carnivalGallery2": {
+    "src": "https://picsum.photos/seed/cg-2/800/600",
+    "hint": "carnival fun"
+  },
+  "carnivalGallery3": {
+    "src": "https://picsum.photos/seed/cg-3/800/600",
+    "hint": "carnival fun"
+  },
+  "carnivalGallery4": {
+    "src": "https://picsum.photos/seed/cg-4/800/600",
+    "hint": "carnival fun"
+  },
+  "primaryAdventuresHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FPrimary%20School%20Adventures%20(1).jpg?alt=media&token=baf96c88-8e21-44cf-97ac-90d6738ae015",
+    "hint": "primary excursion"
+  },
+  "middleHighSchoolJourneysHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FMiddle%20%26%20High%20School%20Journeys%20(1).jpg?alt=media&token=7d2e28d5-8c7c-4139-a34a-c6cf4f975885",
+    "hint": "secondary field trip"
+  },
+  "annualDayHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FAnnual%20Day%20(1).jpg?alt=media&token=1fde4bbd-952a-419b-9e47-deafefd3e2a0",
+    "hint": "school concert"
+  },
+  "afterSchoolClubsHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FAfter-school%20Clubs%20(1).jpg?alt=media&token=4a537012-17ae-49e1-b6e6-2b2e2aa323b1",
+    "hint": "student activities"
+  },
+  "alphabetDiplomaHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FPathways%2FThe%20aLphabet%20Diploma%20Header.jpg?alt=media&token=6950dba3-603e-4539-980d-3f81e6c80364",
+    "hint": "graduation"
+  },
+  "languagesHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FPathways%2FLanguages%20Header.jpg?alt=media&token=7ba0aa64-9be1-4df3-a602-091ea9d72ae9",
+    "hint": "multilingual"
+  },
+  "artsHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FPathways%2FThe%20Arts%20Header.jpg?alt=media&token=70ca4e49-9988-42f4-a2db-e5ba00c65971",
+    "hint": "creative arts"
+  },
+  "artsPYP": {
+    "src": "https://picsum.photos/seed/apyp/800/600",
+    "hint": "primary arts"
+  },
+  "artsMYP": {
+    "src": "https://picsum.photos/seed/amyp/800/600",
+    "hint": "secondary arts"
+  },
+  "artsDP": {
+    "src": "https://picsum.photos/seed/adp/800/600",
+    "hint": "diploma arts"
+  },
+  "gettingInvolvedHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FGetting%20Involved%20Header%20(1).jpg?alt=media&token=7bd78f84-ec0b-4e0f-97d5-e4e312c66621",
+    "hint": "community"
+  },
+  "ibResultsHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FUniversity%20and%20Beyond%2FIB%20Results%20%26%20University%20Placements%20(1).jpg?alt=media&token=3d7932ae-aa0e-42c8-ac47-c8e71bcdc0bd",
+    "hint": "academic success"
+  },
+  "msaLogo": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FThe%20aLphabet%20Diploma%2FMSA%20(1).png?alt=media&token=febdf082-675e-491e-a7b0-3514689beb00",
+    "hint": "msa logo"
+  },
+  "admissionStep1": {
+    "src": "https://picsum.photos/seed/ast-1/800/600",
+    "hint": "apply online"
+  },
+  "admissionStep2": {
+    "src": "https://picsum.photos/seed/ast-2/800/600",
+    "hint": "review"
+  },
+  "admissionStep3": {
+    "src": "https://picsum.photos/seed/ast-3/800/600",
+    "hint": "visit"
+  },
+  "admissionStep4": {
+    "src": "https://picsum.photos/seed/ast-4/800/600",
+    "hint": "test"
+  },
+  "admissionStep5": {
+    "src": "https://picsum.photos/seed/ast-5/800/600",
+    "hint": "enrol"
+  },
+  "accreditationHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FAbout%20Alphabet%2FAccreditation%20Header.jpg?alt=media&token=86b8ad6a-7103-4e43-8248-b2a3ee0932f4",
+    "hint": "accreditation"
+  },
+  "affiliationsHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FAbout%20Alphabet%2FOur%20Affiliations%20Header.jpg?alt=media&token=0ba2274e-b5e7-430a-9a52-550f758556eb",
+    "hint": "affiliations"
+  },
+  "blogHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FLatest%20Blogs%20(1).jpg?alt=media&token=c0fee834-7e28-49e2-9a4c-091ea9d72ae9",
+    "hint": "news hero"
+  },
+  "careersHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website-Static-Images%2FCome%20work%20with%20us%20-%202.jpg?alt=media&token=e23af0e7-b8de-4c71-8a65-6bf434d11403",
+    "hint": "careers"
+  },
+  "collaborativeEnv": {
+    "src": "https://picsum.photos/seed/coenv/800/600",
+    "hint": "team work"
+  },
+  "parentInternship": {
+    "src": "https://picsum.photos/seed/pin/800/600",
+    "hint": "internship"
+  },
+  "reportIssueHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website-Static-Images%2FReport%20Issue.jpg?alt=media&token=4b76446e-07bb-4a95-a185-fed48da8a15e",
+    "hint": "feedback hero"
+  },
+  "nonDiscriminationHero": {
+    "src": "https://picsum.photos/seed/ndh-hero/1920/1080",
+    "hint": "equality"
+  },
+  "termsHero": {
+    "src": "https://picsum.photos/seed/th-hero/1920/1080",
+    "hint": "legal terms"
+  },
+  "siteMapHero": {
+    "src": "https://picsum.photos/seed/smh-hero/1920/1080",
+    "hint": "navigation map"
+  },
+  "itDepartmentHero": {
+    "src": "https://picsum.photos/seed/ith-hero/1920/1080",
+    "hint": "tech support"
+  },
+  "tokGallery1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FTOK%2FTOK%20Exhibition2.webp?alt=media&token=e917dc75-0235-4615-bdac-752ef1b5a9eb",
+    "hint": "critical thinking"
+  },
+  "tokGallery2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FTOK%2FTOK%20Exhibition3.webp?alt=media&token=5a584014-200d-41f2-9ea8-397d3414cb70",
+    "hint": "critical thinking"
+  },
+  "tokGallery3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FTOK%2FTOK%20Exhibition4.webp?alt=media&token=33d8341f-4e63-420b-927d-971f7e59d15a",
+    "hint": "critical thinking"
+  },
+  "tokGallery4": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FTOK%2FTok%20Exhibition1.webp?alt=media&token=89d83c61-aed7-4cc7-a31c-db8ad24d96b5",
+    "hint": "critical thinking"
+  },
+  "tokExhibition": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FTOK%2FTOK%20Exhibition.webp?alt=media&token=43a01b9e-414f-4b8b-b8b3-fb81d1519ab0",
+    "hint": "exhibit"
+  },
+  "munGallery1": {
+    "src": "https://picsum.photos/seed/mg-1/800/600",
+    "hint": "diplomacy"
+  },
+  "munGallery2": {
+    "src": "https://picsum.photos/seed/mg-2/800/600",
+    "hint": "diplomacy"
+  },
+  "munGallery3": {
+    "src": "https://picsum.photos/seed/mg-3/800/600",
+    "hint": "diplomacy"
+  },
+  "munGallery4": {
+    "src": "https://picsum.photos/seed/mg-4/800/600",
+    "hint": "diplomacy"
+  },
+  "interhouseSports1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FInter-house%20Competitions%2FSports1.jpg?alt=media&token=8b87d4e2-5a4d-4271-ad80-6687c755e65f",
+    "hint": "sports"
+  },
+  "interhouseSports2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FInter-house%20Competitions%2FSports2.jpg?alt=media&token=d55e8880-2147-4829-a470-24bdf55ff86e",
+    "hint": "sports"
+  },
+  "interhouseSports3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FInter-house%20Competitions%2FSports3.jpg?alt=media&token=0c9eef5d-f1b8-479a-b897-47efe20bb41b",
+    "hint": "sports"
+  },
+  "interhouseAcademic1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FInter-house%20Competitions%2FAcademic1.jpg?alt=media&token=5dbd8ba8-2ebb-4c41-b657-b4f5e6ac811e",
+    "hint": "academic quiz"
+  },
+  "interhouseAcademic2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FInter-house%20Competitions%2FAcademic2.png?alt=media&token=9ded43cd-f293-4563-acab-366eb1a4e5ca",
+    "hint": "academic quiz"
+  },
+  "interhouseAcademic3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FInter-house%20Competitions%2FAcademic3.jpg?alt=media&token=ff029d32-03b2-4797-a823-0fa7c72402eb",
+    "hint": "academic quiz"
+  },
+  "investitureGallery1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FInvestiture%20Ceremony%2FMoments%20of%20Pride2.webp?alt=media&token=d56f2a43-6f9d-4fb1-a94e-fe704d412ca1",
+    "hint": "leaders"
+  },
+  "investitureGallery2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FInvestiture%20Ceremony%2FMoments%20of%20Pride3.webp?alt=media&token=1ddd3ae4-e1cd-40c2-9283-dd08c2c5bfc2",
+    "hint": "leaders"
+  },
+  "investitureGallery3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FInvestiture%20Ceremony%2FMoments%20of%20Pride4.webp?alt=media&token=6ed1eb37-516a-4758-98d6-729d23caed6c",
+    "hint": "leaders"
+  },
+  "investitureGallery4": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FInvestiture%20Ceremony%2FMoments%20of%20Pride1.webp?alt=media&token=9ecef28c-4007-48c2-9bdb-7fdda55f7c08",
+    "hint": "leaders"
+  },
+  "annualDayGallery1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FAnnual%20Day%2FThe%20Greatest%20Showman.webp?alt=media&token=6f6726a6-faad-47a5-9abf-90687fb0626c",
+    "hint": "theatre"
+  },
+  "annualDayGallery2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FAnnual%20Day%2FMamma%20Mia.webp?alt=media&token=8f96c487-a94f-42c6-9286-952b1564f221",
+    "hint": "theatre"
+  },
+  "annualDayGallery3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FAnnual%20Day%2FThe%20Sound%20of%20Music.webp?alt=media&token=f5588a20-ef4a-4cab-83d4-ef616d5ebb9a",
+    "hint": "theatre"
+  },
+  "annualDayGallery4": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FAnnual%20Day%2FStage%20Performance.webp?alt=media&token=92060b7a-3e7a-40f5-9c63-a58706a29174",
+    "hint": "theatre"
+  },
+  "slcImage": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FCelebrations%20of%20Learning%2FSLC.jpg?alt=media&token=3827d4af-f1ef-4ee0-a711-412a974d093e",
+    "hint": "student led"
+  },
+  "unitCelebrationImage": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FCelebrations%20of%20Learning%2FEnd%20of%20Unit%20Celebration.jpg?alt=media&token=37d71b0e-6a07-437b-838c-e18368dbf2e3",
+    "hint": "unit presentation"
+  },
+  "mypShowcaseImage": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FCelebrations%20of%20Learning%2FMYP%20Showcase.jpg?alt=media&token=85c88247-23fd-4520-9430-339ff2fe5951",
+    "hint": "myp projects"
+  },
+  "privacyPolicyHero": {
+    "src": "https://picsum.photos/seed/pph-hero/1920/1080",
+    "hint": "data privacy"
+  },
+  "pillarLearning": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FMYP%2FMYPApproachestolearnin.jpeg?alt=media&token=fa06d01e-c6c5-476b-87c3-375ec3356bbf",
+    "hint": "learning skills"
+  },
+  "pillarTeaching": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FMYP%2FMYPApproachestoTeachinG.jpeg?alt=media&token=e85ff902-0016-476d-a979-267122edb826",
+    "hint": "teaching approach"
+  },
+  "pillarContexts": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FMYP%2FMYPPersonalProjec.jpeg?alt=media&token=b736bf53-122c-4891-9e24-a4db07dce40c",
+    "hint": "global lens"
+  },
+  "pillarConcepts": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FMYP%2FMYPconcep.jpeg?alt=media&token=5ee549b8-911d-4496-8c81-bbe465456a07",
+    "hint": "core concepts"
+  },
+  "gcIdentities": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FMYP%2FSix%20Global%20Contexts%2FMYPExtras8.jpeg?alt=media&token=b515d7c0-4904-4d7b-b7f5-72aeb2582e4b",
+    "hint": "identity"
+  },
+  "gcOrientation": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FMYP%2FSix%20Global%20Contexts%2FContexts7.jpeg?alt=media&token=a4948213-7614-400b-bba9-e886f43043db",
+    "hint": "location"
+  },
+  "gcExpression": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FMYP%2FSix%20Global%20Contexts%2FContexts6.jpeg?alt=media&token=9f857721-7be0-43a0-9596-346d02f41464",
+    "hint": "creative expression"
+  },
+  "gcInnovation": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FMYP%2FSix%20Global%20Contexts%2FContexts4.jpeg?alt=media&token=33121563-2b15-40ad-b109-e7fea5d03add",
+    "hint": "innovation"
+  },
+  "gcGlobalization": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FMYP%2FSix%20Global%20Contexts%2FContexts2.jpeg?alt=media&token=35d7223a-3ba8-44fe-8b54-ed897c9ae083",
+    "hint": "globalization"
+  },
+  "gcFairness": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FMYP%2FSix%20Global%20Contexts%2FContexts1.jpeg?alt=media&token=18b51d35-6624-4f1e-ad38-2d6ddb55ddec",
+    "hint": "fairness"
+  },
+  "serviceAsActionMYPHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FService%20as%20Action%20(MYP).jpg?alt=media&token=45232e9d-6637-4972-8e4d-928602150f64",
+    "hint": "myp service"
+  },
+  "serviceAsActionMYP1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FService%20as%20Action%20(MYP)%2FService%20as%20Action.jpg?alt=media&token=dad4bcb6-6ad9-4df3-97bc-09849241f9ce",
+    "hint": "service"
+  },
+  "serviceAsActionMYP2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FService%20as%20Action%20(MYP)%2FCommunity%20Project.jpg?alt=media&token=98854b38-f086-4ac0-8f28-b1149e56d8e2",
+    "hint": "service"
+  },
+  "serviceAsActionMYP3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FService%20as%20Action%20(MYP)%2FPersonal%20Project.jpg?alt=media&token=e6fa8e3b-9698-4027-ac5f-e2f917432245",
+    "hint": "service"
+  },
+  "casHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FService%20as%20Action%20DP.jpg?alt=media&token=3809eaf1-062b-4741-9dad-81e5f37da712",
+    "hint": "dp cas"
+  },
+  "casCreativity": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FService%20as%20Action%20(DP)%2FCreativity.jpg?alt=media&token=b5976698-1e14-4623-bc85-c1f9cd528bc2",
+    "hint": "creativity"
+  },
+  "casActivity": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FService%20as%20Action%20(DP)%2FActivity.jpg?alt=media&token=38acc6e7-042f-4acf-b175-3ffe67cd2fa4",
+    "hint": "physical activity"
+  },
+  "casService": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FService%20as%20Action%20(DP)%2FService.jpg?alt=media&token=f8796247-527c-4077-9302-211b5fb12ca7",
+    "hint": "community service"
+  },
+  "studentInternshipsHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FStudent%20Internships.jpg?alt=media&token=9a9eb0a9-1654-416d-bd8f-c99208377ffb",
+    "hint": "career experience"
+  },
+  "internshipMentorship": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FStudent%20Internships%2FMentorship.jpg?alt=media&token=765cbb18-982f-4871-9f83-65d92630de4f",
+    "hint": "mentor"
+  },
+  "internshipShadowing": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FStudent%20Internships%2FWorkplace%20Shadowing.jpg?alt=media&token=f2b815ec-4cf2-4440-b5e1-5149c07a3391",
+    "hint": "shadowing"
+  },
+  "internshipWorkshop": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FStudent%20Internships%2FInternships%20%26%20Workshops.jpg?alt=media&token=cb1a4309-e3f3-4143-88b8-0e4e5b1ac810",
+    "hint": "workshop"
+  },
+  "studentLedPerformanceHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FStudent-led%20Performances.jpg?alt=media&token=05af92e7-5c7d-4746-af5b-1ed4a9ab9438",
+    "hint": "student stage"
+  },
+  "flashMobImage": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FStudent-led%20Performances%2FMentorship%20Through%20Arts%20(1).jpg?alt=media&token=4f7f9a08-ee50-4e1b-8156-985cf9bc130d",
+    "hint": "dance"
+  },
+  "peerMentorshipImage": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FStudent-led%20Performances%2FSpontaneous%20Celebrations%20(1).jpg?alt=media&token=1e8d3783-ff07-4c7b-b969-ec3509d3fdd8",
+    "hint": "teaching"
+  },
+  "performanceGallery1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FStudent-led%20Performances%2FGallery%2FstudentGallery1.jpg?alt=media&token=ee289bef-4a69-4333-a272-d6543607202d",
+    "hint": "performance"
+  },
+  "performanceGallery2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FStudent-led%20Performances%2FGallery%2FstudentGallery2.jpg?alt=media&token=e22c40ca-430a-4590-b003-f735b202e6e6",
+    "hint": "performance"
+  },
+  "performanceGallery3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FStudent-led%20Performances%2FGallery%2FstudentGallery3.jpg?alt=media&token=282dd898-a822-4196-b921-7e8d6483b72b",
+    "hint": "performance"
+  },
+  "performanceGallery4": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FThe%20aLphabet%20Difference%2FStudent-led%20Performances%2FGallery%2FstudentGallery4.jpg?alt=media&token=dfcaa034-59dc-40f1-979c-aa41f059d745",
+    "hint": "performance"
+  },
+  "marathonHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FaLphabet%20Run%20Club.jpg?alt=media&token=efe23da5-6420-464d-9565-fc37f3778efe",
+    "hint": "run club"
+  },
+  "podcastHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FPodcast%20(2).jpg?alt=media&token=374c2a9d-fe2f-40f3-ad3f-3565fbcf04f5",
+    "hint": "radio"
+  },
+  "podcastEpisode1": {
+    "src": "https://i.ytimg.com/vi/twyOstjrlAU/hqdefault.jpg",
+    "hint": "interview"
+  },
+  "podcastEpisode2": {
+    "src": "https://i.ytimg.com/vi/3gExKpxBBVI/hqdefault.jpg",
+    "hint": "interview"
+  },
+  "podcastEpisode3": {
+    "src": "https://picsum.photos/seed/pe3/800/600",
+    "hint": "interview"
+  },
+  "sustainabilityHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FSustainability%20at%20aLphabet%20(1).jpg?alt=media&token=9272bf13-1d25-4837-87ab-a2d18e503dd2",
+    "hint": "green school"
+  },
+  "languagesPYP": {
+    "src": "https://picsum.photos/seed/lpyp/800/600",
+    "hint": "language class"
+  },
+  "languagesMYP": {
+    "src": "https://picsum.photos/seed/lmyp/800/600",
+    "hint": "language class"
+  },
+  "alumniHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FAlumni%20(1).jpg?alt=media&token=5f0530e2-706a-46e0-a1fd-c1dd73031896",
+    "hint": "graduates"
+  },
+  "satExamCentreHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FUniversity%20and%20Beyond%2FSAT%20Exam%20Centre.jpg?alt=media&token=45bff534-685e-4f1c-bdff-fe25bc38a550",
+    "hint": "sat test"
+  },
+  "satExamCentreInfo": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FUniversity%20and%20Beyond%2FSAT%20Exam%2Fsat.webp?alt=media&token=798ff3c4-75a5-4bf9-82f7-0c5f57d48b5d",
+    "hint": "sat centre"
+  },
+  "serviceAsActionHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FThe%20aLphabet%20Difference%2FService%20as%20Action%20(PYP)%20(1).jpg?alt=media&token=46c43055-8504-4a63-9527-5f3765c9ac97",
+    "hint": "community impact"
+  },
+  "eipImage": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FSupport%20in%20MYP%20%26%20DP%2Fsupport%20in%20myp%20%26%20dp%201.webp?alt=media&token=ec115867-da22-4403-afe3-830bee3bb694",
+    "hint": "english immersion"
+  },
+  "englishBImage": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FSupport%20in%20MYP%20%26%20DP%2Fsupport%20in%20myp%20%26%20dp%202.webp?alt=media&token=5604fcff-6e07-45b3-be3c-33d8a1670095",
+    "hint": "language b"
+  },
+  "ssstImage": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FPathways%2FSupport%20in%20MYP%20%26%20DP%2Fsupport%20in%20myp%20%26%20dp%203.webp?alt=media&token=41457ef6-9989-4b53-8cc4-e081281b4d5f",
+    "hint": "self taught"
+  },
+  "mypDpSupportHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FPathways%2FSupport%20in%20MYP%20%26%20DP%20Header.jpg?alt=media&token=c7bcca07-8577-47eb-9f9d-fdcf90c42453",
+    "hint": "support services"
+  },
+  "primaryAdventuresGallery1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FPYP%20Adventures%2FGallery1.jpeg?alt=media&token=baf92389-41a5-4943-b5a4-f37a29dc69c3",
+    "hint": "field trip"
+  },
+  "primaryAdventuresGallery2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FPYP%20Adventures%2FGallery2.jpg?alt=media&token=64915494-f0de-4757-8f86-7da6c8347918",
+    "hint": "field trip"
+  },
+  "primaryAdventuresGallery3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FPYP%20Adventures%2FGallery3.jpg?alt=media&token=681e8f75-2184-4f33-9d3f-4ef218320507",
+    "hint": "field trip"
+  },
+  "primaryAdventuresGallery4": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FPYP%20Adventures%2FGallery4.jpeg?alt=media&token=69c11bf6-2aca-4807-b2fe-8b65a055a611",
+    "hint": "field trip"
+  },
+  "journeysEgypt": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FMYP%20Adventures%2FEducational_trips.jpg?alt=media&token=14285aae-4bfe-4a00-82e3-7e5343d3c54c",
+    "hint": "egypt trip"
+  },
+  "journeysOoty": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FMYP%20Adventures%2FManali.jpeg?alt=media&token=bcd141c4-d506-42cb-9c4d-636923b44314",
+    "hint": "ooty trip"
+  },
+  "journeysKochi": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FMYP%20Adventures%2Fkochi.jpg?alt=media&token=6646b126-3f3e-4606-9170-2e8535db68a8",
+    "hint": "kochi trip"
+  },
+  "journeysHimalayas": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FMYP%20Adventures%2Footy%20(1).jpeg?alt=media&token=1f45c5f1-59a8-4bb3-b0f8-6248060de388",
+    "hint": "himalayas trip"
+  },
+  "summerCampGallery1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FSummer%20Camps%2FSummer-Gallery1.jpg?alt=media&token=57d2b75c-e3ed-44fa-90e4-ad90b0ffa3ff",
+    "hint": "camp activity"
+  },
+  "summerCampGallery2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FSummer%20Camps%2FSummer-Gallery2.jpg?alt=media&token=26d54309-df81-4c0f-a059-1a9aa12b6438",
+    "hint": "camp activity"
+  },
+  "summerCampGallery3": {
+    "src": "http://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FSummer%20Camps%2FSummer-Gallery3.jpg?alt=media&token=edf86b55-6f08-4a6b-8d0a-46808f1cdc77",
+    "hint": "camp activity"
+  },
+  "summerCampGallery4": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FSummer%20Camps%2FSummer-Gallery4.jpg?alt=media&token=53cc3c52-fe2e-4eea-a85a-f2ac9d325f93",
+    "hint": "camp activity"
+  },
+  "beyondTheStageHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FBeyond%20the%20Stage%20(1).jpg?alt=media&token=185f157b-9b68-4ea7-ab1a-2633386b5d73",
+    "hint": "stage lighting"
+  },
+  "beyondTheStageGallery1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FBeyond%20the%20Stage%2FMoments%20of%20Expression.JPG?alt=media&token=8cc23446-7421-4100-bb77-ffb3e93c8b6f",
+    "hint": "performance"
+  },
+  "beyondTheStageGallery2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FBeyond%20the%20Stage%2FMoments%20of%20Expression2.JPG?alt=media&token=34ff5f93-e244-49b6-98e3-1bc656afa413",
+    "hint": "performance"
+  },
+  "beyondTheStageGallery3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FBeyond%20the%20Stage%2FMoments%20of%20Expression3.JPG?alt=media&token=c9ecacb9-a39c-4f6b-adb9-50f59939f9c0",
+    "hint": "performance"
+  },
+  "beyondTheStageGallery4": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FBeyond%20the%20Stage%2FMoments%20of%20Expression4.JPG?alt=media&token=d333dac1-563f-4a55-af38-1326c3154808",
+    "hint": "performance"
+  },
+  "graduationHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FGraduation%20(1).jpg?alt=media&token=1b5d86f2-b2c4-4dc4-aca7-bd0dca9394f8",
+    "hint": "graduation day"
+  },
+  "graduationGallery1": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FGraduation%2FProud%20Moments1.webp?alt=media&token=b8b74967-b690-445d-862f-1f03003764e4",
+    "hint": "grad ceremony"
+  },
+  "graduationGallery2": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FGraduation%2FProud%20Moments2.webp?alt=media&token=b98cfc98-69eb-4a52-9f56-957548c85a45",
+    "hint": "grad ceremony"
+  },
+  "graduationGallery3": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FGraduation%2FProud%20Moments3.webp?alt=media&token=543a5d3f-43a9-488e-b307-7837b58d2976",
+    "hint": "grad ceremony"
+  },
+  "graduationGallery4": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website%20Image%2FStudent%20Life%2FGraduation%2FProud%20Moments4.webp?alt=media&token=be8cf163-6e50-4d6f-b3ca-693987a5bb50",
+    "hint": "grad ceremony"
+  },
+  "studentUnionHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Header%20Images%2FStudent%20Life%2FStudent%20Leadership.jpg?alt=media&token=7d57d110-4797-4273-8eea-a8f4ff958efd",
+    "hint": "student leaders"
+  },
+  "palavakkamGallery1": {
+    "src": "https://picsum.photos/seed/pvk1/800/600",
+    "hint": "campus exterior"
+  },
+  "palavakkamGallery2": {
+    "src": "https://picsum.photos/seed/pvk2/800/600",
+    "hint": "campus interior"
+  },
+  "universityGuidanceHero": {
+    "src": "https://firebasestorage.googleapis.com/v0/b/studio-3412478480-3cfa7.firebasestorage.app/o/Website-Static-Images%2FUniversity%20Guidence.jpg?alt=media&token=6b889c43-295a-45c6-b669-2f8c4a54d466",
+    "hint": "student looking at university"
+  }
+}

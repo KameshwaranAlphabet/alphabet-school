@@ -1,0 +1,719 @@
+{
+  "entities": {
+    "BlogPost": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "BlogPost",
+      "type": "object",
+      "description": "Represents a blog post within the CMS.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the blog post."
+        },
+        "title": {
+          "type": "string",
+          "description": "Title of the blog post."
+        },
+        "slug": {
+          "type": "string",
+          "description": "URL-friendly slug for the blog post."
+        },
+        "content": {
+          "type": "string",
+          "description": "Main content of the blog post, likely in HTML or Markdown format."
+        },
+        "authorId": {
+          "type": "string",
+          "description": "Reference to Author. (Relationship: Author 1:N BlogPost)"
+        },
+        "publishedAt": {
+          "type": "string",
+          "description": "Date and time when the blog post was published.",
+          "format": "date-time"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Date and time when the blog post was created.",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "Date and time when the blog post was last updated.",
+          "format": "date-time"
+        },
+        "tagIds": {
+          "type": "array",
+          "description": "References to Tags. (Relationship: Tag N:N BlogPost)",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "slug",
+        "content",
+        "authorId",
+        "publishedAt",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Author": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Author",
+      "type": "object",
+      "description": "Represents an author of blog posts.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the author."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the author."
+        },
+        "email": {
+          "type": "string",
+          "description": "Email address of the author.",
+          "format": "email"
+        },
+        "bio": {
+          "type": "string",
+          "description": "Short biography of the author."
+        },
+        "profileImageUrl": {
+          "type": "string",
+          "description": "URL of the author's profile image.",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "email",
+        "bio"
+      ]
+    },
+    "Tag": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Tag",
+      "type": "object",
+      "description": "Represents a tag associated with blog posts.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the tag."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the tag."
+        },
+        "slug": {
+          "type": "string",
+          "description": "URL-friendly slug for the tag."
+        },
+        "description": {
+          "type": "string",
+          "description": "Description of the tag."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "slug"
+      ]
+    },
+    "CarouselItem": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "CarouselItem",
+      "type": "object",
+      "description": "Represents an item in the homepage hero carousel.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the carousel item."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL of the image for the carousel item.",
+          "format": "uri"
+        },
+        "quoteText": {
+          "type": "string",
+          "description": "Text quote displayed on the carousel item."
+        },
+        "authorName": {
+          "type": "string",
+          "description": "Name of the author of the quote."
+        },
+        "isActive": {
+          "type": "boolean",
+          "description": "Indicates whether the carousel item is currently active (displayed)."
+        }
+      },
+      "required": [
+        "id",
+        "imageUrl",
+        "quoteText",
+        "authorName",
+        "isActive"
+      ]
+    },
+    "NewsArticle": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "NewsArticle",
+      "type": "object",
+      "description": "Represents a news article or event displayed on the campus life news grid.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the news article."
+        },
+        "title": {
+          "type": "string",
+          "description": "Title of the news article."
+        },
+        "excerpt": {
+          "type": "string",
+          "description": "Short summary or excerpt of the news article."
+        },
+        "content": {
+          "type": "string",
+          "description": "Full content of the news article, likely in HTML or Markdown format."
+        },
+        "publishedAt": {
+          "type": "string",
+          "description": "Date and time when the news article was published.",
+          "format": "date-time"
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL of the image associated with the news article.",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "excerpt",
+        "content",
+        "publishedAt",
+        "imageUrl"
+      ]
+    },
+    "Program": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Program",
+      "type": "object",
+      "description": "Represents a school program (e.g., Kindergarten, EYP, PYP, MYP, DP).",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the program."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the program (e.g., Kindergarten)."
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description of the program."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL of the image associated with the program.",
+          "format": "uri"
+        },
+        "pageUrl": {
+          "type": "string",
+          "description": "URL of the program's dedicated page.",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "description",
+        "imageUrl",
+        "pageUrl"
+      ]
+    },
+    "Accreditation": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Accreditation",
+      "type": "object",
+      "description": "Represents an accreditation or affiliation logo displayed in the footer.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the accreditation."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the accreditation organization."
+        },
+        "logoUrl": {
+          "type": "string",
+          "description": "URL of the accreditation logo.",
+          "format": "uri"
+        },
+        "tooltipText": {
+          "type": "string",
+          "description": "Text displayed as a tooltip on mouse-over."
+        },
+        "affiliationUrl": {
+          "type": "string",
+          "description": "Link to the official accreditation / affiliation page",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "logoUrl",
+        "tooltipText",
+        "affiliationUrl"
+      ]
+    },
+    "Subscription": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Subscription",
+      "type": "object",
+      "description": "Represents a newsletter subscription.",
+      "properties": {
+        "email": {
+          "type": "string",
+          "description": "Email address of the subscriber.",
+          "format": "email"
+        },
+        "subscribedAt": {
+          "type": "string",
+          "description": "Date and time when the user subscribed.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "email",
+        "subscribedAt"
+      ]
+    },
+    "ContactSubmission": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ContactSubmission",
+      "type": "object",
+      "description": "Represents a submission from the contact form.",
+      "properties": {
+        "firstName": {
+          "type": "string"
+        },
+        "lastName": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string",
+          "format": "email"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "parent",
+            "student",
+            "alumni",
+            "faculty",
+            "other"
+          ]
+        },
+        "message": {
+          "type": "string"
+        },
+        "submittedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "firstName",
+        "lastName",
+        "email",
+        "phone",
+        "role",
+        "message",
+        "submittedAt"
+      ]
+    },
+    "TourBooking": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "TourBooking",
+      "type": "object",
+      "description": "Represents a tour booking request from the 'Visit Us' form.",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string",
+          "format": "email"
+        },
+        "mobile": {
+          "type": "string"
+        },
+        "campus": {
+          "type": "string",
+          "enum": [
+            "Palavakkam",
+            "St. Mary's Road"
+          ]
+        },
+        "grade": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "guests": {
+          "type": "number"
+        },
+        "message": {
+          "type": "string"
+        },
+        "bookedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "name",
+        "email",
+        "mobile",
+        "campus",
+        "grade",
+        "date",
+        "guests",
+        "bookedAt"
+      ]
+    },
+    "Testimonial": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Testimonial",
+      "type": "object",
+      "description": "Represents a testimonial from a parent, student, or alumni.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the testimonial."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the person giving the testimonial."
+        },
+        "role": {
+          "type": "string",
+          "description": "Role of the person (e.g., Parent, Student)."
+        },
+        "quote": {
+          "type": "string",
+          "description": "The testimonial text."
+        },
+        "avatar": {
+          "type": "string",
+          "description": "URL of the person's avatar image.",
+          "format": "uri"
+        },
+        "rating": {
+          "type": "number",
+          "description": "The star rating from 1 to 5."
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Date and time when the testimonial was added.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "role",
+        "quote",
+        "avatar",
+        "rating",
+        "createdAt"
+      ]
+    },
+    "ReportedIssue": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ReportedIssue",
+      "type": "object",
+      "description": "Represents an issue reported by a user via the website form.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name of the person reporting the issue (optional)."
+        },
+        "email": {
+          "type": "string",
+          "description": "Email of the person for follow-up (optional).",
+          "format": "email"
+        },
+        "pageUrl": {
+          "type": "string",
+          "description": "The URL of the page where the issue occurred.",
+          "format": "uri-reference"
+        },
+        "description": {
+          "type": "string",
+          "description": "A detailed description of the issue."
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "typo",
+            "broken-link",
+            "functional-error",
+            "other"
+          ],
+          "description": "The category of the reported issue."
+        },
+        "submittedAt": {
+          "type": "string",
+          "description": "Date and time when the issue was reported.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "pageUrl",
+        "description",
+        "category",
+        "submittedAt"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/users/{authorId}",
+        "definition": {
+          "entityName": "Author",
+          "schema": {
+            "$ref": "#/backend/entities/Author"
+          },
+          "description": "Stores author profiles.  'authorId' is the Firebase Auth UID. Supports listing of authors.",
+          "params": [
+            {
+              "name": "authorId",
+              "description": "The Firebase Auth UID of the author."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{authorId}/blogPosts/{blogPostId}",
+        "definition": {
+          "entityName": "BlogPost",
+          "schema": {
+            "$ref": "#/backend/entities/BlogPost"
+          },
+          "description": "Stores blog posts created by each author. Path-based ownership enables secure access control. Includes denormalized 'authorId' for authorization independence.",
+          "params": [
+            {
+              "name": "authorId",
+              "description": "The Firebase Auth UID of the author."
+            },
+            {
+              "name": "blogPostId",
+              "description": "The unique ID of the blog post."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/tags/{tagId}",
+        "definition": {
+          "entityName": "Tag",
+          "schema": {
+            "$ref": "#/backend/entities/Tag"
+          },
+          "description": "Stores tags that can be associated with blog posts. Supports listing of tags.",
+          "params": [
+            {
+              "name": "tagId",
+              "description": "The unique ID of the tag."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/carouselItems/{carouselItemId}",
+        "definition": {
+          "entityName": "CarouselItem",
+          "schema": {
+            "$ref": "#/backend/entities/CarouselItem"
+          },
+          "description": "Stores carousel items for the homepage. Supports listing of carousel items.",
+          "params": [
+            {
+              "name": "carouselItemId",
+              "description": "The unique ID of the carousel item."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/newsArticles/{newsArticleId}",
+        "definition": {
+          "entityName": "NewsArticle",
+          "schema": {
+            "$ref": "#/backend/entities/NewsArticle"
+          },
+          "description": "Stores news articles for the campus life section. Supports listing of news articles.",
+          "params": [
+            {
+              "name": "newsArticleId",
+              "description": "The unique ID of the news article."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/programs/{programId}",
+        "definition": {
+          "entityName": "Program",
+          "schema": {
+            "$ref": "#/backend/entities/Program"
+          },
+          "description": "Stores program information (e.g., Kindergarten, EYP). Supports listing of programs.",
+          "params": [
+            {
+              "name": "programId",
+              "description": "The unique ID of the program."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/accreditations/{accreditationId}",
+        "definition": {
+          "entityName": "Accreditation",
+          "schema": {
+            "$ref": "#/backend/entities/Accreditation"
+          },
+          "description": "Stores accreditation and affiliation logos for the footer. Supports listing of accreditations.",
+          "params": [
+            {
+              "name": "accreditationId",
+              "description": "The unique ID of the accreditation."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/subscriptions/{subscriptionId}",
+        "definition": {
+          "entityName": "Subscription",
+          "schema": {
+            "$ref": "#/backend/entities/Subscription"
+          },
+          "description": "Stores newsletter subscriptions.",
+          "params": [
+            {
+              "name": "subscriptionId",
+              "description": "The unique ID of the subscription."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/contactUs/{submissionId}",
+        "definition": {
+          "entityName": "ContactSubmission",
+          "schema": {
+            "$ref": "#/backend/entities/ContactSubmission"
+          },
+          "description": "Stores submissions from the contact us form.",
+          "params": [
+            {
+              "name": "submissionId",
+              "description": "The unique ID of the form submission."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/tourBookings/{bookingId}",
+        "definition": {
+          "entityName": "TourBooking",
+          "schema": {
+            "$ref": "#/backend/entities/TourBooking"
+          },
+          "description": "Stores tour booking requests from the 'Visit Us' form.",
+          "params": [
+            {
+              "name": "bookingId",
+              "description": "The unique ID of the tour booking."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/roles_admin/{uid}",
+        "definition": {
+          "entityName": "adminRole",
+          "schema": {
+            "$ref": "#/backend/entities/Author"
+          },
+          "description": "Documents in this collection represent users with 'admin' role. Existence determines role. The document content is not relevant.",
+          "params": [
+            {
+              "name": "uid",
+              "description": "The Firebase Auth UID of the admin user."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/testimonials/{testimonialId}",
+        "definition": {
+          "entityName": "Testimonial",
+          "schema": {
+            "$ref": "#/backend/entities/Testimonial"
+          },
+          "description": "Stores testimonials for display on the homepage. Publicly readable.",
+          "params": [
+            {
+              "name": "testimonialId",
+              "description": "The unique ID of the testimonial."
+            }
+          ]
+        }
+      },
+       {
+        "path": "/reportedIssues/{issueId}",
+        "definition": {
+          "entityName": "ReportedIssue",
+          "schema": {
+            "$ref": "#/backend/entities/ReportedIssue"
+          },
+          "description": "Stores user-submitted issue reports from the website.",
+          "params": [
+            {
+              "name": "issueId",
+              "description": "The unique ID of the reported issue."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "This Firestore structure is designed to support a CMS for aLphabet International School, focusing on blog posts, authors, tags, carousel items, news articles, programs, and accreditations. The structure prioritizes authorization independence by using path-based ownership for blog posts and authors, and by storing roles directly in the database, avoiding complex `get()` calls in security rules. All documents in a collection share the same security requirements (Structural Segregation), simplifying rules.  The structure uses the Membership Map pattern for collaborative data if collaborative editing features were to be implemented in the future. \n\n**Authorization Independence:**  Blog posts are owned by authors, reflected in the `/users/{authorId}/blogPosts/{blogPostId}` path. This eliminates the need to fetch parent document data to authorize access to blog posts.  If collaborative features are added, membership maps within blog post documents will also denormalize author roles.\n\n**QAPs (Rules are not Filters):**\n*   **List Operations:** Segregation of data into collections with homogeneous security postures (e.g., all documents in `/users/{authorId}/blogPosts` share the same ownership-based access control) enables secure list operations.  The security rules can simply check if `request.auth.uid == authorId` to allow listing of blog posts for a specific author.\n\n\nThis design ensures a secure, scalable, and debuggable Firestore structure for the aLphabet International School CMS."
+  }
+}
